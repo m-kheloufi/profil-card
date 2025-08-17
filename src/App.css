@@ -1,0 +1,29 @@
+.img {
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  border: solid black 4px;
+}
+.header {
+  text-align: center;
+}
+
+img {
+  max-width: 400px;
+  max-height: min-content;
+}
+p {
+  margin: 10px 10px;
+}
+.skills {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin: 10px 10px;
+}
+span {
+  border-radius: 5px;
+  padding: 2px 5px;
+}
